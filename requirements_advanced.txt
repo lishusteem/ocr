@@ -1,0 +1,21 @@
+# Advanced OCR System Requirements
+
+# Core OCR
+pytesseract>=0.3.10
+
+# PDF handling
+pdf2image>=1.16.3
+
+# Image processing
+Pillow>=10.0.0
+
+# Advanced image processing (for adaptive thresholding)
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# PDF manipulation (optional)
+PyPDF2>=3.0.0
+
+# PDF creation for testing (optional)
+reportlab>=4.0.0
+

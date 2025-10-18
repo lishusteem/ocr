@@ -1,0 +1,20 @@
+# Tesseract OCR Python Requirements
+
+# Core OCR library
+pytesseract>=0.3.10
+
+# PDF to image conversion
+pdf2image>=1.16.3
+
+# Image processing
+Pillow>=10.0.0
+
+# PDF manipulation (optional)
+PyPDF2>=3.0.0
+
+# GUI (included with Python on Windows)
+# tkinter - usually pre-installed
+
+# PDF creation for testing (optional)
+reportlab>=4.0.0
+

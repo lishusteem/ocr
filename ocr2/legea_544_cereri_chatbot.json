@@ -1,0 +1,905 @@
+{
+  "metadata": {
+    "scop": "Knowledge base pentru LLM - generare cereri scrise conform Legii 544/2001",
+    "focus": "Perspectiva cetățeanului care solicită informații de interes public",
+    "versiune": "1.0",
+    "data": "2025-10-18",
+    "sursa_legala": "Legea 544/2001 actualizată august 2016"
+  },
+
+  "principii_fundamentale": {
+    "regula_de_aur": "Accesul la informații este REGULA, limitarea este EXCEPȚIA",
+    "transparenta": {
+      "descriere": "Autoritățile trebuie să funcționeze transparent",
+      "implicatie_pentru_cerere": "Nu trebuie să justifici DE CE vrei informația - este dreptul tău"
+    },
+    "gratuit": {
+      "descriere": "Accesul la informații este gratuit",
+      "exceptie": "Plătești doar costul tehnic de copiere (max 0.05% din salariul minim/pagină)",
+      "implicatie_pentru_cerere": "Poți menționa în cerere că solici informația în format electronic pentru a evita costurile"
+    },
+    "in_dubio_pro_transparentia": {
+      "descriere": "În caz de dubiu, se interpretează în favoarea transparenței",
+      "implicatie_pentru_cerere": "Dacă ești nesigur dacă o informație este exceptată, cere-o oricum"
+    }
+  },
+
+  "definitii_esentiale": {
+    "informatie_de_interes_public": {
+      "definitie_legala": "Orice informație care privește activitățile sau rezultă din activitățile unei autorități publice sau instituții publice",
+      "articol": "2.b",
+      "caracteristici": [
+        "Indiferent de suport (hârtie, electronic, video, audio)",
+        "Indiferent de formă (document, email, raport, factură)",
+        "Indiferent de modul de exprimare (text, cifre, imagini)"
+      ],
+      "exemple_concrete": [
+        "Bugete și execuții bugetare",
+        "Contracte de achiziții publice",
+        "Contracte de privatizare",
+        "Strategii și programe",
+        "Rapoarte de activitate",
+        "Procese-verbale de ședințe",
+        "Studii de fezabilitate",
+        "Facturi și chitanțe",
+        "Corespondență cu impact public",
+        "Decizii administrative",
+        "Avize și autorizații emise",
+        "Liste de beneficiari de fonduri publice",
+        "Organigrame șistate de funcții",
+        "Registre de evidență"
+      ],
+      "ce_NU_este": [
+        "Opinii personale ale funcționarilor",
+        "Proiecte în lucru (draft-uri incomplete)",
+        "Informații din viitor (planuri nefinalizate) - DAR strategiile aprobate DA"
+      ]
+    },
+    "autoritate_publica": {
+      "definitie_legala": "Orice autoritate sau instituție publică ce utilizează sau administrează resurse financiare publice",
+      "articol": "2.a",
+      "exemple": [
+        "Ministere și agenții guvernamentale",
+        "Primării și consilii locale/județene",
+        "Prefecturi",
+        "Regii autonome",
+        "Companii cu stat majoritar",
+        "Spitale publice",
+        "Universități de stat",
+        "Poliție, Jandarmerie",
+        "Operatori de utilități publice",
+        "Partide politice (pentru fondurile publice primite)",
+        "Federații sportive (pentru fondurile publice)",
+        "ONG-uri de utilitate publică (pentru fondurile publice)"
+      ]
+    }
+  },
+
+  "structura_obligatorie_cerere": {
+    "articol": "6.3",
+    "elemente_obligatorii": {
+      "autoritatea_destinatara": {
+        "obligatoriu": true,
+        "explicatie": "Numele complet al autorității/instituției publice",
+        "exemple": [
+          "Primăria Municipiului București",
+          "Ministerul Sănătății",
+          "Consiliul Județean Iași",
+          "Spitalul Clinic Județean de Urgență Cluj"
+        ],
+        "erori_comune": [
+          "Nu scrie doar 'Primăria' fără să specifici care",
+          "Nu scrie 'Domnule Primar' - cererea merge către instituție, nu persoană"
+        ],
+        "template": "Către: [Denumirea completă a autorității/instituției publice]"
+      },
+      "descrierea_informatiei": {
+        "obligatoriu": true,
+        "explicatie": "Informația solicitată trebuie să fie IDENTIFICABILĂ - autoritatea trebuie să înțeleagă exact ce cauți",
+        "reguli": [
+          "FII SPECIFIC: 'bugetul pentru 2023' nu 'niște informații despre bani'",
+          "DELIMITEAZĂ TEMPORAL: specifică perioada (an, lună, dată)",
+          "DELIMITEAZĂ TEMATIC: specifică departamentul, proiectul, persoana dacă e relevant",
+          "DAR nu trebuie să cunoști numărul exact de înregistrare sau locația fizică"
+        ],
+        "exemple_bune": [
+          "Solicit accesul la bugetul Direcției de Sănătate Publică pentru anul 2023, inclusiv defalcarea pe capitole de cheltuieli",
+          "Solicit copie a contractului de achiziție publică nr. 1234/2023 pentru furnizarea de echipamente medicale",
+          "Solicit procesele-verbale ale ședințelor Consiliului Local din perioada ianuarie-martie 2024",
+          "Solicit lista tuturor autorizațiilor de construire emise în sectorul 1 în anul 2023",
+          "Solicit numărul total de angajați din cadrul instituției, defalcat pe departamente, la data de 31.12.2023"
+        ],
+        "exemple_rele": [
+          "❌ Vreau niște informații despre primărie",
+          "❌ Tot ce aveți despre proiectul X",
+          "❌ Dați-mi documentele alea",
+          "❌ Informații despre corupție" (prea vag - trebuie specific ce contract, ce decizie)"
+        ],
+        "formulari_standard": [
+          "Solicit accesul la informații privind [descriere precisă]",
+          "În baza Legii 544/2001, vă rog să îmi comunicați [descriere precisă]",
+          "Vă solicit să îmi furnizați [descriere precisă]",
+          "Solicit copie după [document specific]"
+        ],
+        "template": "Solicit accesul la informații privind: [descriere clară, specifică, cu delimitare temporală și tematică]"
+      },
+      "identitate_solicitant": {
+        "obligatoriu": true,
+        "componente": {
+          "nume_prenume": {
+            "obligatoriu": true,
+            "explicatie": "Numele complet al solicitantului",
+            "pentru_persoane_juridice": "Denumirea companiei + reprezentant legal"
+          },
+          "semnatura": {
+            "obligatoriu": true,
+            "explicatie": "Semnătură olografă pentru cererile pe hârtie",
+            "pentru_email": "Nu este obligatorie semnătura digitală - lipsa semnăturii în email NU poate fi motiv de refuz (art. 26.5)",
+            "importante": "Dacă trimiți prin email, menționează: 'Cerere transmisă electronic în baza art. 26.2 din Legea 544/2001'"
+          }
+        },
+        "template": "Nume și prenume: [Prenume NUME]\nSemnătura: [semnătură]"
+      },
+      "adresa_raspuns": {
+        "obligatoriu": true,
+        "explicatie": "Unde vrei să primești răspunsul",
+        "optiuni": [
+          "Adresă poștală completă",
+          "Adresă email",
+          "Ambele (recomandat)"
+        ],
+        "important": "Dacă soliciți răspuns electronic, menționați explicit: 'Solicit răspunsul în format electronic la adresa...'",
+        "template": "Adresa pentru răspuns: [adresă poștală]\nEmail: [adresă email]"
+      }
+    },
+    "elemente_optionale_dar_recomandate": {
+      "mentiune_legala": {
+        "recomandat": true,
+        "explicatie": "Menționarea Legii 544/2001 ajută autoritatea să identifice rapid tipul cererii",
+        "formulari": [
+          "În baza Legii 544/2001 privind liberul acces la informațiile de interes public",
+          "Conform art. 6 din Legea 544/2001",
+          "În temeiul Legii nr. 544/2001"
+        ]
+      },
+      "format_dorit": {
+        "recomandat": true,
+        "explicatie": "Specifică dacă vrei electronic sau hârtie",
+        "avantaje_electronic": [
+          "Gratis (nu plătești copiere)",
+          "Mai rapid",
+          "Mai ușor de procesat"
+        ],
+        "formulari": [
+          "Solicit informațiile în format electronic (PDF/Word/Excel)",
+          "Vă rog să transmiteți informațiile pe email",
+          "Dacă informațiile sunt disponibile în format editabil, solicit să fie furnizate în acest format (art. 26.4)"
+        ]
+      },
+      "termen_asteptat": {
+        "optional": true,
+        "explicatie": "Poți menționa că știi termenul legal",
+        "formulari": [
+          "Conform art. 7, aștept răspunsul în termen de 10 zile",
+          "Vă rog să respectați termenul legal de răspuns"
+        ],
+        "atentie": "Nu este necesar - termenul se aplică oricum"
+      },
+      "urgenta": {
+        "optional": true,
+        "cand_se_foloseste": "Doar dacă există un motiv real de urgență",
+        "formulari": [
+          "Având în vedere urgența (motivul...), solicit răspuns prioritar",
+          "Solicit comunicarea informațiilor în termenul minim legal"
+        ],
+        "atentie": "Nu abuza - urgența falsă nu accelerează procesul"
+      }
+    },
+    "ce_NU_trebuie_inclus": [
+      {
+        "ce": "Motivul pentru care soliciți informația",
+        "de_ce": "Nu trebuie să justifici - este dreptul tău (art. 6.1)",
+        "exemplu_gresit": "❌ Am nevoie de aceste informații pentru a scrie un articol...",
+        "exemplu_corect": "✓ Solicit informații privind... (STOP, fără explicații)"
+      },
+      {
+        "ce": "Utilizarea viitoare a informației",
+        "de_ce": "Autoritatea nu are voie să te întrebe ce faci cu informația",
+        "exemplu_gresit": "❌ Vreau să verific dacă ați cheltuit corect...",
+        "exemplu_corect": "✓ Solicit accesul la... (fără să explici scopul)"
+      },
+      {
+        "ce": "Amenințări sau formulări agresive",
+        "de_ce": "Reduce șansele de cooperare, fără beneficii legale",
+        "exemplu_gresit": "❌ Dacă nu îmi dați informațiile, vă dau în judecată!",
+        "exemplu_corect": "✓ În caz de refuz, îmi rezerv dreptul de a contesta conform legii"
+      },
+      {
+        "ce": "Solicitări multiple disparate",
+        "de_ce": "Complică procesarea - mai bine faci cereri separate",
+        "exemplu_gresit": "❌ Vreau bugetul pe 2023, contractele de achiziții din 2022, și listele de angajați din 2021",
+        "exemplu_corect": "✓ Trei cereri separate pentru fiecare informație"
+      }
+    ]
+  },
+
+  "informatii_disponibile_din_oficiu": {
+    "descriere": "Aceste informații TREBUIE să fie deja publicate de autorități fără să le ceri",
+    "articol": "5.1",
+    "implicatie": "Verifică ÎNTÂI pe site-ul instituției înainte să faci cerere",
+    "cand_faci_cerere_totusi": "Dacă informația nu este pe site SAU este incompletă/neactualizată",
+    "lista_completa": [
+      {
+        "categorie": "Acte normative",
+        "descriere": "Legile, hotărârile, regulamentele care reglementează organizarea și funcționarea",
+        "exemple": [
+          "Regulamentul de organizare și funcționare",
+          "Hotărâri ale Consiliului Local",
+          "Ordine ale ministrului"
+        ],
+        "unde_gasesti": "Secțiunea 'Legislație' pe site"
+      },
+      {
+        "categorie": "Structură organizatorică",
+        "descriere": "Organigramă, atribuții departamente, program funcționare, program audiențe",
+        "exemple": [
+          "Organigrama instituției",
+          "Atribuțiile fiecărui departament",
+          "Program de lucru cu publicul",
+          "Zile și ore de audiențe"
+        ],
+        "unde_gasesti": "Secțiunea 'Despre noi' sau 'Organizare'"
+      },
+      {
+        "categorie": "Conducere și responsabili",
+        "descriere": "Numele și prenumele persoanelor din conducere și ale responsabilului cu informațiile publice",
+        "exemple": [
+          "Director/Primar/Ministru",
+          "Directori de departamente",
+          "Responsabil relații publice"
+        ]
+      },
+      {
+        "categorie": "Date de contact",
+        "descriere": "Denumire, sediu, telefon, fax, email, pagină internet",
+        "ce_trebuie_sa_contina": [
+          "Adresa fizică completă",
+          "Număr telefon/fax",
+          "Email oficial",
+          "Link website"
+        ]
+      },
+      {
+        "categorie": "Financiar",
+        "descriere": "Surse financiare, buget, bilanț contabil",
+        "exemple": [
+          "Bugetul pe anul curent",
+          "Execuția bugetară",
+          "Bilanțul contabil",
+          "Surse de finanțare"
+        ],
+        "unde_gasesti": "Secțiunea 'Transparență' sau 'Buget'"
+      },
+      {
+        "categorie": "Programe și strategii",
+        "descriere": "Documentele strategice și programele în derulare",
+        "exemple": [
+          "Strategia de dezvoltare",
+          "Programul de guvernare locală",
+          "Planuri de acțiune"
+        ]
+      },
+      {
+        "categorie": "Liste de documente",
+        "descriere": "Registrul documentelor disponibile",
+        "ce_contine": "Categoriile de documente pe care le poți solicita"
+      },
+      {
+        "categorie": "Categorii de documente gestionate",
+        "descriere": "Tipurile de documente produse/gestionate de instituție"
+      },
+      {
+        "categorie": "Modalități de contestare",
+        "descriere": "Cum poți contesta dacă ți se refuză accesul",
+        "ce_trebuie_sa_explice": [
+          "Procedura de reclamație administrativă",
+          "Procedura de plângere la tribunal",
+          "Termene și formulare"
+        ]
+      },
+      {
+        "categorie": "Raport de activitate",
+        "descriere": "Raport periodic (cel puțin anual) publicat în Monitorul Oficial partea a III-a",
+        "articol": "5.3",
+        "cand": "Anual, până la sfârșitul lui aprilie"
+      },
+      {
+        "categorie": "Contracte de privatizare",
+        "descriere": "Contractele de privatizare încheiate după intrarea în vigoare a legii (după 22.12.2001)",
+        "articol": "5.5",
+        "exceptie": "Dacă nu conțin informații comerciale sensibile"
+      },
+      {
+        "categorie": "Contracte de achiziții publice",
+        "descriere": "Toate contractele de achiziții publice",
+        "articol": "11^1",
+        "obligatoriu": "Da, la cerere, în max 10-30 zile"
+      }
+    ],
+    "cum_formulezi_cererea": {
+      "daca_nu_gasesti_pe_site": "Solicit accesul la [informația din oficiu] care nu este disponibilă pe pagina de internet a instituției",
+      "daca_este_incomplete": "Solicit versiunea completă/actualizată a [informației din oficiu], deoarece cea publicată pe site este incompletă/depășită",
+      "daca_vrei_format_specific": "Deși informația este publicată pe site, solicit comunicarea acesteia în format editabil (Excel/Word) conform art. 26.4"
+    }
+  },
+
+  "informatii_exceptate": {
+    "descriere": "Informații la care accesul poate fi limitat - dar NUMAI în condiții stricte",
+    "principiu": "Excepțiile sunt de STRICTĂ interpretare - nu se extind prin analogie",
+    "articol": "12.1",
+    "regula_de_aur_anti_abuz": {
+      "articol": "13",
+      "text": "Informațiile care favorizează sau ascund încălcarea legii de către o autoritate NU pot fi clasificate",
+      "implicatie": "Corupția, ilegalitățile NU pot fi secrete - dacă suspectezi asta, cere informația oricum"
+    },
+    "regula_anonimizare": {
+      "articol": "33.2^1",
+      "text": "Dacă un document conține ATÂT informații publice CÂT ȘI exceptate, informațiile publice vor fi comunicate după anonimizarea celor exceptate",
+      "implicatie": "Nu pot refuza tot documentul - trebuie să anonimizeze partea exceptată și să îți dea restul"
+    },
+
+    "lista_exceptii": [
+      {
+        "id": "aparare_nationala",
+        "categorie": "Apărare națională, siguranță și ordine publică",
+        "articol": "12.1.a",
+        "conditie_obligatorie": "DOAR dacă informațiile sunt CLASIFICATE conform legii protecției informațiilor clasificate",
+        "ce_inseamna": [
+          "Trebuie să existe un act de clasificare",
+          "Nu pot să spună 'e secret' fără clasificare oficială",
+          "Clasificarea trebuie să fie validă și motivată"
+        ],
+        "exemple_ce_POATE_fi_exceptat": [
+          "Planuri de apărare națională clasificate",
+          "Informații operative ale serviciilor secrete",
+          "Tactici și tehnici ale forțelor de ordine în operațiuni în curs"
+        ],
+        "exemple_ce_NU_poate_fi_exceptat": [
+          "❌ Bugetul Ministerului Apărării (e public)",
+          "❌ Numărul de polițiști din oraș (e public)",
+          "❌ Contractele de achiziții pentru echipamente (e public)",
+          "❌ Statistici despre criminalitate (e public)"
+        ],
+        "cum_verifici": "Întreabă: 'Este această informație clasificată oficial? Conform cărei legi și prin ce act?'",
+        "formulare_in_cerere": [
+          "Solicit informații privind [subiect]. Dacă autoritatea consideră că informațiile sunt exceptate ca fiind clasificate, vă rog să comunicați temeiul legal și actul de clasificare.",
+          "Precizez că bugetele și contractele publice nu pot fi clasificate conform jurisprudenței și principiilor transparenței."
+        ]
+      },
+      {
+        "id": "deliberari",
+        "categorie": "Deliberări ale autorităților și interese economice/politice ale României",
+        "articol": "12.1.b",
+        "conditie_obligatorie": "DOAR dacă sunt CLASIFICATE",
+        "ce_sunt_deliberarile": [
+          "Discuții în ședințe de guvern",
+          "Dezbateri interne înainte de adoptarea deciziilor",
+          "Consultări între instituții"
+        ],
+        "ce_NU_sunt_deliberari": [
+          "❌ Deciziile finale (acestea sunt publice)",
+          "❌ Procesele-verbale ale ședințelor publice",
+          "❌ Hotărârile adoptate"
+        ],
+        "exemple_ce_POATE_fi_exceptat": [
+          "Stenograme ale ședințelor secrete de guvern pe teme de securitate națională (clasificate)",
+          "Negocieri diplomatice în curs pe teme sensibile (clasificate)"
+        ],
+        "exemple_ce_NU_poate_fi_exceptat": [
+          "✓ Procesele-verbale ale ședințelor Consiliului Local (publice)",
+          "✓ Hotărârile adoptate de Guvern (publice)",
+          "✓ Deciziile administrative (publice)",
+          "✓ Contractele semnate (publice)"
+        ],
+        "cum_formulezi": "Solicit procesele-verbale ale ședințelor publice ale [organism]. Conform legii, deliberările publice nu sunt exceptate de la acces."
+      },
+      {
+        "id": "comerciale_financiare",
+        "categorie": "Informații comerciale sau financiare sensibile",
+        "articol": "12.1.c",
+        "conditii_cumulative": [
+          "Trebuie să fie informații comerciale/financiare ȘI",
+          "Publicitatea lor să aducă atingere dreptului de proprietate intelectuală/industrială SAU principiului concurenței loiale"
+        ],
+        "important": "Nu e suficient să fie 'comercial' - trebuie să DOVEDEASCĂ că publicarea dăunează concurenței sau proprietății intelectuale",
+        "exemple_ce_POATE_fi_exceptat": [
+          "Formulă chimică secretă a unui produs",
+          "Know-how tehnic unic",
+          "Strategii de ofertare pentru licitații în curs",
+          "Prețuri confidențiale în contracte cu clauze de confidențialitate justificate"
+        ],
+        "exemple_ce_NU_poate_fi_exceptat": [
+          "✓ Valoarea contractelor publice (MEREU publice)",
+          "✓ Prețurile plătite din bani publici (MEREU publice)",
+          "✓ Condițiile contractuale din achiziții publice (MEREU publice)",
+          "✓ Cifra de afaceri a companiilor cu stat majoritar (publică)",
+          "✓ Salarii în instituții publice (publice, cu respectarea GDPR pentru identitate)"
+        ],
+        "jurisprudenta": "În practica instanțelor, această excepție este interpretată FOARTE restrictiv - contractele publice sunt aproape întotdeauna publice",
+        "cum_formulezi": [
+          "Solicit contractul de achiziție publică nr. X. Conform jurisprudenței ÎCCJ, contractele din bani publici nu pot fi exceptate ca secrete comerciale.",
+          "Solicit valorile plătite din bugetul public pentru [serviciu/produs]. Prețurile din bani publici sunt informații de interes public."
+        ]
+      },
+      {
+        "id": "date_personale",
+        "categorie": "Date cu caracter personal",
+        "articol": "12.1.d",
+        "regula_generala": "Date personale ale persoanelor private NU pot fi solicitate",
+        "EXCEPTIE_MAJORA": {
+          "articol": "14.1",
+          "regula": "Datele personale ale funcționarilor publici DEVIN informații de interes public DACĂ afectează capacitatea de exercitare a funcției publice",
+          "ce_inseamna": [
+            "Poți cere informații despre funcționari publici DACĂ sunt relevante pentru funcția lor",
+            "Nu poți cere informații personale fără legătură cu funcția"
+          ]
+        },
+        "ce_POTI_cere_despre_functionari": [
+          "✓ Numele și prenumele (dacă nu e sub acoperire)",
+          "✓ Funcția ocupată",
+          "✓ Salariul și sporurile (ca valoare, nu individual nominalizat - depinde de caz)",
+          "✓ Studii și calificări relevante pentru post",
+          "✓ Condamnări penale (afectează capacitatea de a fi funcționar)",
+          "✓ Incompatibilități și conflicte de interese",
+          "✓ Declarații de avere și interese (PUBLICE prin lege specială)",
+          "✓ Prezență la serviciu, concedii medicale (dacă afectează funcția)",
+          "✓ Sancțiuni disciplinare primite"
+        ],
+        "ce_NU_poti_cere": [
+          "❌ Adresa personală de domiciliu (dacă nu e relevantă pentru funcție)",
+          "❌ CNP complet",
+          "❌ Date medicale personale (afară de cele care împiedică exercitarea funcției)",
+          "❌ Date despre familia și copiii funcționarului (dacă nu e conflict de interese)",
+          "❌ Conturi bancare personale (afară de declarații de avere)"
+        ],
+        "exemple_concrete": [
+          {
+            "cerere": "Solicit lista angajaților din Direcția X cu funcțiile ocupate și salariile aferente",
+            "raspuns_probabil": "✓ Își pot da lista cu funcții. Pentru salarii - depinde de formulare: salariul pe funcție e ok, dar nominalizat persoană-salariu poate fi refuzat (GDPR)"
+          },
+          {
+            "cerere": "Solicit CV-ul și diplomele directorului instituției",
+            "raspuns_probabil": "✓ Dacă sunt relevante pentru funcție (de obicei DA pentru posturi de conducere)"
+          },
+          {
+            "cerere": "Are directorul condamnări penale?",
+            "raspuns_probabil": "✓ DA, afectează capacitatea de exercitare a funcției publice"
+          },
+          {
+            "cerere": "Solicit adresa de domiciliu a primarului",
+            "raspuns_probabil": "❌ Probabil refuz - nu e relevantă pentru funcție (afară de verificare reședință în localitate)"
+          }
+        ],
+        "cum_formulezi": [
+          "Solicit informații despre [funcționar] în măsura în care acestea afectează capacitatea de exercitare a funcției publice, conform art. 14.1.",
+          "Solicit lista funcționarilor din [departament] cu funcțiile ocupate, având în vedere că aceste informații sunt necesare pentru transparența administrației."
+        ],
+        "atentie_gdpr": "Autoritatea poate invoca GDPR, dar Legea 544/2001 este lex specialis pentru informații de interes public - GDPR nu anulează obligația de transparență"
+      },
+      {
+        "id": "anchete_in_curs",
+        "categorie": "Anchete penale sau disciplinare în curs",
+        "articol": "12.1.e",
+        "conditii_cumulative_pentru_refuz": [
+          "Anchetă în curs (nu finalizată) ȘI",
+          "Publicitatea periclitează rezultatul anchetei SAU",
+          "Dezvăluie surse confidențiale SAU",
+          "Pune în pericol viața/integritatea/sănătatea persoanelor"
+        ],
+        "important": "Nu pot refuza doar pentru că 'e anchetă' - trebuie să DOVEDEASCĂ că publicitatea dăunează",
+        "ce_POTI_cere": [
+          "✓ Faptul că există o anchetă (da/nu)",
+          "✓ Obiectul anchetei (despre ce e)",
+          "✓ Stadiul general (în curs/finalizată)",
+          "✓ Rezultatul anchetei DUPĂ finalizare (raportul final)"
+        ],
+        "ce_NU_poti_cere_in_timpul_anchetei": [
+          "❌ Declarații ale martorilor (surse confidențiale)",
+          "❌ Tehnici de investigație folosite (pot compromite ancheta)",
+          "❌ Identitatea persoanelor sub protecție",
+          "❌ Probe în curs de analiză (pot fi compromise)"
+        ],
+        "ce_POTI_cere_dupa_finalizare": [
+          "✓ TOT - ancheta finalizată = informație publică",
+          "✓ Raportul de anchetă complet",
+          "✓ Concluziile și măsurile luate",
+          "✓ Sancțiunile aplicate"
+        ],
+        "exemple": [
+          {
+            "situatie": "Anchetă de corupție în curs la Primărie",
+            "ce_poti_cere": "Solicit informații despre ancheta de corupție: obiectul anchetei, persoanele implicate (dacă sunt funcționari publici), stadiul actual (fără detalii care compromit ancheta)",
+            "ce_nu_poti": "Declarațiile martorilor, probele concrete înainte de finalizare"
+          },
+          {
+            "situatie": "Anchetă disciplinară finalizată",
+            "ce_poti_cere": "TOT - raportul complet, sancțiunea aplicată, motivele"
+          }
+        ],
+        "cum_formulezi": [
+          "Solicit informații despre ancheta privind [subiect], în măsura în care publicitatea acestora nu periclitează rezultatul anchetei conform art. 12.1.e",
+          "Întrucât ancheta s-a finalizat la data de [dată], solicit raportul complet și concluziile"
+        ]
+      },
+      {
+        "id": "proceduri_judiciare",
+        "categorie": "Proceduri judiciare",
+        "articol": "12.1.f",
+        "conditie": "DOAR dacă publicitatea aduce atingere unui proces echitabil SAU interesului legitim al părților",
+        "important": "Procesele sunt, în principiu, PUBLICE - această excepție e foarte rară",
+        "ce_POTI_cere": [
+          "✓ Hotărâri judecătorești definitive (MEREU publice)",
+          "✓ Dosare în care instituția e parte (cu excepții minime)",
+          "✓ Contracte și documente depuse în instanță (dacă nu sunt sigilate)",
+          "✓ Stadiul dosarelor în care instituția e implicată"
+        ],
+        "ce_POATE_fi_exceptat": [
+          "Informații din dosare sigilate de instanță (rar)",
+          "Date despre minori în litigii (protecție specială)",
+          "Informații care ar compromite un proces echitabil (foarte rar)"
+        ],
+        "cum_formulezi": "Solicit informații despre procesele în care [instituția] este parte, inclusiv obiectul, stadiul și hotărârile pronunțate"
+      },
+      {
+        "id": "protectia_minorilor",
+        "categorie": "Protecția minorilor",
+        "articol": "12.1.g",
+        "conditie": "Informații a căror publicare prejudiciază măsurile de protecție a tinerilor",
+        "exemple": [
+          "Identitatea copiilor în sistemul de protecție",
+          "Dosare medicale ale minorilor",
+          "Cazuri de abuz asupra minorilor (identitatea victimelor)"
+        ],
+        "ce_POTI_cere": [
+          "✓ Statistici anonimizate (câți copii în protecție, tipuri de cazuri)",
+          "✓ Bugetul alocat protecției copilului",
+          "✓ Rapoarte generale despre activitatea DGASPC (fără date personale)",
+          "✓ Politici și programe de protecție"
+        ],
+        "cum_formulezi": "Solicit statistici și informații generale despre activitatea de protecție a copilului, fără date personale care ar identifica minorii"
+      }
+    ],
+
+    "strategii_cand_esti_nesigur": {
+      "regula_1": "În caz de dubiu, CERE ORICUM - sarcina probei e pe autoritate",
+      "regula_2": "Menționează în cerere: 'Dacă autoritatea consideră că informațiile sunt exceptate, vă rog să motivați refuzul conform art. 12 și să comunicați partea de informații care NU este exceptată'",
+      "regula_3": "Poți cere informații generale/statistice care să ocolească excepția: în loc de 'numele tuturor angajaților' cere 'numărul de angajați pe departamente'",
+      "formulare_de_protectie": [
+        "Solicit informațiile în măsura permisă de lege, cu anonimizarea eventualelor date exceptate conform art. 33.2^1",
+        "Dacă documentul conține atât informații publice cât și exceptate, solicit comunicarea părții publice după anonimizare",
+        "În cazul în care autoritatea consideră că informațiile sunt parțial exceptate, solicit comunicarea în baza principiului accesului parțial"
+      ]
+    }
+  },
+
+  "termene_si_proceduri": {
+    "termene_raspuns": {
+      "termen_standard": {
+        "zile": 10,
+        "articol": "7.1",
+        "descriere": "Termen standard pentru răspuns",
+        "de_la": "Data înregistrării cererii",
+        "mention_in_cerere": "Optional - poți menționa: 'Conform art. 7, aștept răspunsul în termen de 10 zile de la înregistrare'"
+      },
+      "termen_extins": {
+        "zile": 30,
+        "articol": "7.1",
+        "descriere": "Dacă informația e complexă/voluminoasă",
+        "conditie": "Autoritatea TREBUIE să te notifice în primele 10 zile că are nevoie de prelungire",
+        "ce_faci": "Dacă nu primești notificare în 10 zile și nici răspuns, e refuz tacit"
+      },
+      "refuz": {
+        "zile": 5,
+        "articol": "7.2",
+        "descriere": "Dacă refuză, trebuie să motiveze în scris în max 5 zile",
+        "ce_trebuie_sa_contina_refuzul": [
+          "Motivul legal (care articol)",
+          "Explicație concretă de ce se aplică",
+          "Modalități de contestare"
+        ]
+      }
+    },
+    "cum_calculezi_termenele": {
+      "regula_1": "Nu intră în calcul ziua de la care începe să curgă termenul (ziua înregistrării)",
+      "regula_2": "Nu intră în calcul ziua când se împlinește",
+      "regula_3": "Dacă ultima zi e nelucrătoare, se prelungește la prima zi lucrătoare",
+      "exemplu": "Cerere înregistrată Luni 1 octombrie → termen 10 zile → răspuns până Vineri 11 octombrie (dacă 11 e zi lucrătoare)"
+    },
+    "daca_nu_raspund_la_timp": {
+      "situatie": "Refuz tacit",
+      "ce_faci": "Poți depune reclamație administrativă SAU direct plângere la tribunal",
+      "recomandat": "Încearcă mai întâi reclamația administrativă (mai rapid, mai ieftin)"
+    },
+    "costuri": {
+      "acces_informatii": {
+        "cost": 0,
+        "descriere": "GRATUIT - nu plătești pentru accesul la informații"
+      },
+      "copii_hartie": {
+        "formula": "Maxim 0.05% din salariul minim pe economie per pagină",
+        "exemplu_calcul": "Salariu minim 2025 = 3700 RON → max 1.85 RON/pagină",
+        "cum_eviti": "Solicită informațiile în format electronic - e GRATIS",
+        "mention_in_cerere": "Solicit informațiile în format electronic pentru a evita costurile de copiere"
+      }
+    }
+  },
+
+  "contestatii_si_remedii": {
+    "daca_esti_nemultumit": {
+      "optiune_1_reclamatie_administrativa": {
+        "la_cine": "Conducătorului autorității/instituției (primar, ministru, director)",
+        "termen_depunere": "30 zile de la luarea la cunoștință a refuzului (explicit sau tacit)",
+        "articol": "48.2, 51, 52",
+        "ce_contine_reclamatia": [
+          "Identificarea cererii inițiale (număr înregistrare, dată)",
+          "Motivul nemulțumirii (refuz nejustificat, termen depășit, răspuns incomplet)",
+          "Solicitarea de reexaminare",
+          "Date de contact"
+        ],
+        "termen_raspuns": "15 zile de la înregistrarea reclamației",
+        "ce_se_intampla": [
+          "Se constituie o comisie de analiză",
+          "Comisia cercetează cazul",
+          "Dacă reclamația e întemeiată → primești informațiile + se sancționează funcționarul vinovat",
+          "Dacă e respinsă → motivare + poți merge la instanță"
+        ],
+        "avantaje": [
+          "Gratis",
+          "Mai rapid decât instanța",
+          "Șanse bune dacă cererea ta e legitimă"
+        ],
+        "formulare_tip": [
+          "Subsemnatul [nume], depun reclamație administrativă împotriva refuzului/tăcerii autorității cu privire la cererea mea înregistrată sub nr. [X] la data de [Y]",
+          "Solicit reexaminarea cererii și comunicarea informațiilor solicitate conform Legii 544/2001"
+        ]
+      },
+      "optiune_2_plangere_tribunal": {
+        "la_cine": "Tribunalul - Secția de contencios administrativ",
+        "competenta_teritoriala": "Tribunalul unde domiciliezi TU sau unde e sediul autorității",
+        "termen_depunere": "30 zile de la expirarea termenului art. 7 (deci după 10/30 zile de la cerere)",
+        "articol": "49",
+        "costuri": "FĂRĂ TAXE - scutit de taxă de timbru",
+        "procedura": "Urgentă - se judecă prioritar",
+        "ce_poate_dispune_instanta": [
+          "Obligarea autorității să furnizeze informațiile",
+          "Daune morale",
+          "Daune materiale"
+        ],
+        "recurs": "La Curtea de Apel - decizie definitivă și irevocabilă",
+        "cand_folosesti": [
+          "Reclamația administrativă a fost respinsă",
+          "E urgentă treaba și nu vrei să aștepți",
+          "Vrei să obții și daune",
+          "Consideri că e abuz grav"
+        ]
+      }
+    },
+    "sanctiuni_pentru_functionari": {
+      "descriere": "Funcționarii care refuză nejustificat accesul pot primi sancțiuni disciplinare",
+      "tipuri": "Conform Statutului funcționarilor publici sau Codului muncii",
+      "cand_se_aplica": "Refuz explicit SAU tacit (nu răspund deloc)"
+    }
+  },
+
+  "formulari_si_template_uri": {
+    "template_cerere_simpla": {
+      "nume": "Cerere simplă - model minimal",
+      "cand_folosesti": "Pentru cereri simple, directe",
+      "template": "Către: [Denumirea completă a autorității/instituției publice]\n[Adresa autorității]\n\nOBIECT: Cerere de acces la informații de interes public\n\nÎn baza Legii nr. 544/2001 privind liberul acces la informațiile de interes public, subsemnatul/subsemnata [NUME Prenume], solicit accesul la următoarele informații:\n\n[Descriere clară și specifică a informației solicitate]\n\nSolicit comunicarea informațiilor în format electronic la adresa de email: [email]\n\nDate solicitant:\nNume și prenume: [NUME Prenume]\nAdresa: [Adresa poștală completă]\nEmail: [adresa@email.com]\nTelefon: [număr telefon]\n\nData: [zz.ll.aaaa]\nSemnătura: [semnătură]"
+    },
+    "template_cerere_completa": {
+      "nume": "Cerere completă - model detaliat cu protecții",
+      "cand_folosesti": "Pentru cereri complexe sau când anticipezi posibil refuz",
+      "template": "Către: [Denumirea completă a autorității/instituției publice]\n[Adresa completă]\n\nOBIECT: Cerere de acces la informații de interes public conform Legii nr. 544/2001\n\nStimate domn/doamnă [funcție - ex: Primar/Director/Ministru],\n\nÎn baza Legii nr. 544/2001 privind liberul acces la informațiile de interes public, cu modificările și completările ulterioare, subsemnatul/subsemnata [NUME Prenume], solicit accesul la următoarele informații de interes public:\n\n[Descriere detaliată, specifică, cu delimitare temporală și tematică a informațiilor solicitate]\n\nPrecizări:\n1. Solicit comunicarea informațiilor în format electronic (PDF/Word/Excel) la adresa de email menționată mai jos, pentru a evita costurile de copiere conform art. 9.\n\n2. Dacă informațiile solicitate sunt disponibile în format editabil, solicit comunicarea acestora în format editabil conform art. 26.4.\n\n3. În cazul în care autoritatea consideră că informațiile sunt parțial exceptate de la accesul liber conform art. 12, solicit comunicarea părții publice după anonimizarea informațiilor exceptate, conform art. 33.2^1.\n\n4. Conform art. 7, aștept comunicarea informațiilor în termen de 10 zile de la înregistrarea prezentei sau, în caz de complexitate, notificarea prelungirii termenului până la maximum 30 de zile.\n\n5. În cazul refuzului, vă rog să comunicați în termen de 5 zile motivele detaliate conform art. 7.2 și art. 12, precum și modalitățile de contestare.\n\nDate solicitant:\nNume și prenume: [NUME Prenume]\nCalitate: [cetățean român / reprezentant organizație X]\nAdresa poștală: [Strada, nr., bloc, scara, etaj, ap., Localitate, Județ, Cod poștal]\nAdresa email: [adresa@email.com]\nTelefon: [număr telefon]\n\nÎmi rezerv dreptul de a depune reclamație administrativă sau plângere la instanța de contencios administrativ în cazul în care prezenta cerere nu va fi soluționată conform prevederilor legale.\n\nCu respect,\n\nData: [zz.ll.aaaa]\nSemnătura: [semnătură]"
+    },
+    "template_cerere_buget": {
+      "nume": "Model specific - Cerere buget",
+      "template": "Către: [Denumirea autorității]\n\nOBIECT: Cerere acces informații - Buget și execuție bugetară\n\nÎn baza Legii 544/2001, solicit accesul la următoarele informații privind bugetul [instituției] pentru anul [an]:\n\n1. Bugetul aprobat pentru anul [an], defalcat pe surse de finanțare și capitole de cheltuieli\n2. Execuția bugetară pentru perioada [ianuarie-decembrie an], inclusiv:\n   - Venituri realizate față de venituri planificate\n   - Cheltuieli efectuate față de cheltuieli planificate\n   - Defalcare pe articole și alineate bugetare\n3. Lista tuturor virărilor de credite bugetare efectuate în anul [an]\n4. Situația angajamentelor bugetare și plăților restante la data de [dată]\n\nSolicit informațiile în format electronic editabil (Excel) pentru a facilita analiza.\n\nDate solicitant: [completare standard]\nData: [zz.ll.aaaa]\nSemnătura: [semnătură]"
+    },
+    "template_cerere_contract": {
+      "nume": "Model specific - Cerere contract achiziție publică",
+      "template": "Către: [Denumirea autorității contractante]\n\nOBIECT: Cerere acces la contract de achiziție publică\n\nÎn baza Legii 544/2001 și art. 11^1 privind obligația de publicare a contractelor de achiziții publice, solicit accesul la:\n\n1. Contractul de achiziție publică nr. [număr] / [dată] încheiat între [autoritate] și [operator economic] pentru [obiectul contractului]\n\n2. Documentele anexe la contract:\n   - Caietul de sarcini\n   - Oferta câștigătoare\n   - Procesul-verbal de recepție (dacă contractul s-a executat)\n   - Acte adiționale (dacă există)\n\n3. Informații privind:\n   - Valoarea contractului (cu și fără TVA)\n   - Perioada de execuție\n   - Stadiul actual de execuție\n   - Plățile efectuate până în prezent\n\nPrecizez că, conform jurisprudenței constante, contractele de achiziții publice nu pot fi exceptate ca secrete comerciale, deoarece sunt încheiate din fonduri publice.\n\nSolicit informațiile în format electronic.\n\nDate solicitant: [completare standard]\nData: [zz.ll.aaaa]\nSemnătura: [semnătură]"
+    },
+    "template_reclamatie_administrativa": {
+      "nume": "Model reclamație administrativă",
+      "cand_folosesti": "După refuz sau lipsă de răspuns",
+      "template": "Către: [Conducătorul instituției - Primar/Ministru/Director]\n[Denumirea și adresa autorității]\n\nOBIECT: Reclamație administrativă conform art. 48.2 și art. 51 din Legea 544/2001\n\nStimate domn/doamnă [funcție],\n\nSubsemnatul/subsemnata [NUME Prenume], depun prezenta reclamație administrativă împotriva [refuzului explicit/refuzului tacit/răspunsului incomplet] la cererea mea de acces la informații de interes public înregistrată la instituția dumneavoastră sub nr. [număr înregistrare] la data de [dată].\n\nSCURT ISTORIC:\n- La data de [dată] am solicitat accesul la [descriere scurtă informație]\n- [Descrie ce s-a întâmplat: nu am primit răspuns / am primit refuz motivat prin... / am primit răspuns incomplet]\n\nMOTIVE:\n1. [Explică de ce consideri că refuzul e nejustificat / de ce termenul legal a fost depășit / de ce răspunsul e incomplet]\n\n2. Informațiile solicitate sunt de interes public conform art. 2.b și NU se încadrează în excepțiile de la art. 12 pentru că: [argumentează]\n\n3. [Dacă e cazul] Autoritatea nu a motivat corespunzător refuzul / Nu a indicat temeiul legal exact\n\nSOLICIT:\n1. Reexaminarea cererii mele nr. [număr] din [dată]\n2. Comunicarea informațiilor solicitate în termenul legal de 15 zile prevăzut de art. 53\n3. Aplicarea măsurilor legale împotriva funcționarilor răspunzători de nerespectarea Legii 544/2001\n\nDate solicitant:\n[Date complete]\n\nÎmi rezerv dreptul de a formula plângere la instanța de contencios administrativ în cazul în care prezenta reclamație nu va fi soluționată favorabil.\n\nData: [zz.ll.aaaa]\nSemnătura: [semnătură]"
+    }
+  },
+
+  "sfaturi_practice": {
+    "inainte_de_a_scrie_cererea": [
+      {
+        "sfat": "Verifică site-ul instituției",
+        "de_ce": "Informațiile din oficiu trebuie să fie deja publicate - economisești timp",
+        "unde": "Secțiuni: Transparență, Legislație, Buget, Achiziții publice"
+      },
+      {
+        "sfat": "Fii cât mai specific posibil",
+        "de_ce": "Cu cât ești mai clar, cu atât mai greu pot refuza sau tergiversa",
+        "exemplu": "În loc de 'informații despre angajați' → 'numărul de angajați pe departamente la data de 31.12.2023'"
+      },
+      {
+        "sfat": "Delimitează temporal",
+        "de_ce": "Eviți să primești tone de informații irelevante",
+        "exemplu": "'pentru anul 2023' sau 'pentru perioada ianuarie-martie 2024'"
+      },
+      {
+        "sfat": "Solicită format electronic",
+        "de_ce": "E gratis, mai rapid, mai ușor de procesat",
+        "cum": "Menționează explicit: 'Solicit în format electronic (PDF/Excel)'"
+      }
+    ],
+    "in_timpul_procesului": [
+      {
+        "sfat": "Păstrează dovada depunerii",
+        "cum": [
+          "Dacă depui personal → cere număr de înregistrare",
+          "Dacă trimiți prin poștă → scrisoare recomandată cu confirmare",
+          "Dacă trimiți pe email → păstrează confirmare trimitere"
+        ]
+      },
+      {
+        "sfat": "Calculează termenul corect",
+        "cum": "Folosește un calendar - marchează ziua 10 și ziua 30 de la înregistrare",
+        "atentie": "Nu intră weekendurile în calcul doar dacă cad pe ultima zi"
+      },
+      {
+        "sfat": "Dacă nu primești răspuns în 10 zile",
+        "ce_faci": "Sună la instituție și întreabă: 'Care e stadiul cererii mele nr. X? Veți prelungi termenul?'"
+      }
+    ],
+    "daca_primesti_refuz": [
+      {
+        "sfat": "Citește cu atenție motivarea",
+        "ce_verifici": [
+          "Au invocat un articol specific din art. 12?",
+          "Au explicat CONCRET de ce se aplică?",
+          "Au oferit alternative (ex: informații parțiale)?",
+          "Au indicat cum poți contesta?"
+        ]
+      },
+      {
+        "sfat": "Evaluează dacă merită contestarea",
+        "intreaba_te": [
+          "Refuzul e clar nejustificat?",
+          "Informația e importantă pentru tine?",
+          "Ai timp/resurse pentru contestare?"
+        ]
+      },
+      {
+        "sfat": "Încearcă întâi reclamația administrativă",
+        "de_ce": "E gratuită, mai rapidă, șanse bune dacă ai dreptate",
+        "cum": "Scrie la conducătorul instituției, nu la aceeași persoană care a refuzat"
+      }
+    ],
+    "erori_comune_de_evitat": [
+      {
+        "eroare": "Cerere prea vagă",
+        "exemplu_gresit": "Vreau informații despre primărie",
+        "de_ce_e_rau": "Pot refuza că nu înțeleg ce vrei",
+        "cum_corectezi": "Fii specific: 'Solicit bugetul primăriei pe 2023, defalcat pe capitole'"
+      },
+      {
+        "eroare": "Prea multe cereri într-una",
+        "exemplu_gresit": "Vreau bugetul 2023, contractele 2022, și lista angajaților 2021",
+        "de_ce_e_rau": "Complici procesarea, cresc șansele de refuz",
+        "cum_corectezi": "Fă 3 cereri separate - câte una pentru fiecare tip de informație"
+      },
+      {
+        "eroare": "Ton agresiv sau acuzator",
+        "exemplu_gresit": "Vreau să văd unde ați furat banii!",
+        "de_ce_e_rau": "Antagonizezi funcționarii, fără beneficii legale",
+        "cum_corectezi": "Ton neutru, profesional: 'Solicit informații privind...'"
+      },
+      {
+        "eroare": "Explicații despre de ce vrei informația",
+        "exemplu_gresit": "Am nevoie de aceste date pentru că scriu un articol despre...",
+        "de_ce_e_rau": "Nu e necesar și poate da idei de refuz",
+        "cum_corectezi": "Nu explica motivul - e dreptul tău, punct"
+      },
+      {
+        "eroare": "Uitați să lași date de contact",
+        "de_ce_e_rau": "Nu pot răspunde, cererea devine inutilă",
+        "cum_corectezi": "ÎNTOTDEAUNA include: email + telefon + adresă"
+      }
+    ]
+  },
+
+  "cazuri_speciale": {
+    "pentru_jurnalisti": {
+      "drepturi_suplimentare": [
+        "Răspuns verbal în max 24 ore (art. 8.5)",
+        "Acreditare în 2 zile (art. 42.2)",
+        "Acces la conferințe de presă și evenimente publice (art. 43)",
+        "Protecție opinie - nu pot retrage acreditarea pentru opinii (art. 42.3)"
+      ],
+      "cum_te_identifici": "Menționează în cerere: 'În calitate de jurnalist la [publicație], solicit...'"
+    },
+    "pentru_ong_uri": {
+      "avantaj": "Poți solicita informații în interes public general, nu doar personal",
+      "identificare": "Menționează: 'În numele [ONG], solicit informații pentru...'",
+      "atentie": "Dacă ONG-ul primește bani publici, e SUPUS și el Legii 544/2001"
+    },
+    "informatii_despre_companii_private_cu_bani_publici": {
+      "regula": "Companiile cu stat majoritar sunt supuse Legii 544/2001",
+      "ce_poti_cere": [
+        "Contracte încheiate",
+        "Bugete și bilanțuri",
+        "Decizii ale consiliului de administrație",
+        "Liste de furnizori/clienți (dacă implică bani publici)"
+      ],
+      "atentie": "Pot invoca secret comercial - dar greu justificabil dacă e din bani publici"
+    },
+    "informatii_de_la_partide_politice": {
+      "regula": "Partidele sunt supuse legii DOAR pentru fondurile publice primite",
+      "ce_poti_cere": [
+        "Cum au cheltuit subvențiile de la stat",
+        "Rapoarte financiare pentru partea publică",
+        "Contracte plătite din fonduri publice"
+      ],
+      "ce_nu_poti_cere": [
+        "Finanțări private",
+        "Strategii de campanie",
+        "Membri și structuri interne (dacă nu implică bani publici)"
+      ]
+    }
+  },
+
+  "exemple_complete_cereri_de_succes": [
+    {
+      "scenariu": "Cetățean vrea să afle cât s-a cheltuit pe reparații străzi în cartierul său",
+      "cerere_model": "Către: Primăria Municipiului [X]\n\nOBIECT: Cerere acces informații - Cheltuieli reparații străzi\n\nÎn baza Legii 544/2001, solicit următoarele informații privind lucrările de reparații și întreținere a străzilor din cartierul [Nume cartier] în perioada 2022-2024:\n\n1. Lista tuturor contractelor de reparații/asfaltări încheiate pentru străzile din cartierul [X], cu mențiunea:\n   - Numele străzii\n   - Firma executantă\n   - Valoarea contractului\n   - Perioada de execuție\n   - Stadiul actual\n\n2. Valoarea totală alocată pentru reparații străzi în cartierul [X] în anii 2022, 2023, 2024\n\n3. Valoarea totală cheltuită efectiv până la data prezentei\n\nSolicit informațiile în format electronic (Excel dacă e posibil).\n\n[Date solicitant]\nData: [zz.ll.aaaa]\nSemnătura:",
+      "de_ce_functioneaza": [
+        "Specific (cartier, perioada)",
+        "Structurat (listă clară)",
+        "Solicită format util (Excel)",
+        "Nu intră în exceptii"
+      ]
+    },
+    {
+      "scenariu": "Activist vrea să verifice dacă primarul are condamnări penale",
+      "cerere_model": "Către: Primăria [X]\n\nOBIECT: Cerere informații publice despre primar\n\nÎn baza Legii 544/2001, art. 14.1 (informații despre funcționari publici în măsura în care afectează capacitatea de exercitare a funcției), solicit:\n\n1. Are domnul/doamna [Nume Prenume], primar al [localitate], condamnări penale definitive?\n\n2. Dacă da, vă rog să comunicați:\n   - Numărul dosarului\n   - Instanța care a pronunțat hotărârea\n   - Fapta pentru care a fost condamnat\n   - Pedeapsa aplicată\n   - Dacă pedeapsa a fost executată/este în curs de executare\n\n3. Are interdicții de a ocupa funcții publice?\n\nPrecizez că aceste informații sunt de interes public conform art. 14.1, deoarece condamnările penale afectează capacitatea de exercitare a funcției de primar.\n\n[Date solicitant]\nData: [zz.ll.aaaa]",
+      "de_ce_functioneaza": [
+        "Invocă explicit art. 14.1",
+        "Justifică de ce e relevant pentru funcție",
+        "Specific și concret",
+        "Greu de refuzat"
+      ]
+    },
+    {
+      "scenariu": "Jurnalist vrea contract suspect de achiziție",
+      "cerere_model": "Către: [Spitalul X]\n\nOBIECT: Cerere acces contract achiziție publică - casetă jurnalistică\n\nÎn calitate de jurnalist la [publicație], în baza Legii 544/2001, art. 11^1 și art. 8.5, solicit accesul URGENT la:\n\nContractul de achiziție publică nr. [dacă știi] / obiect: [descriere - ex: 'achiziție echipamente medicale'] încheiat în [perioadă] între [Spitalul X] și [firmă, dacă știi].\n\nSolicit:\n- Contractul complet\n- Caietul de sarcini\n- Procesul-verbal de evaluare oferte\n- Valoarea și condițiile\n\nConform art. 8.5, solicit răspuns în termen de 24 ore pentru cereri verbale media, sau comunicare scrisă în termenul minim legal.\n\nPrecizez că, conform jurisprudenței, contractele de achiziții publice nu pot fi exceptate ca secrete comerciale.\n\nSolicit format electronic.\n\n[Date solicitant + mențiune publicație]\nData: [zz.ll.aaaa]",
+      "de_ce_functioneaza": [
+        "Se identifică ca jurnalist (prioritate)",
+        "Invocă termenul special 24h",
+        "Anticipează posibila excepție (secret comercial)",
+        "Specific și justificat"
+      ]
+    }
+  ],
+
+  "nota_finala_pentru_llm": {
+    "important": [
+      "ÎNTOTDEAUNA verifică că cererea conține cele 4 elemente obligatorii: autoritate, descriere informație, identitate, adresă",
+      "ÎNCURAJEAZĂ solicitarea în format electronic - e gratis",
+      "AVERTIZEAZĂ despre termene - utilizatorul trebuie să știe când să aștepte răspuns",
+      "EXPLICĂ că accesul e gratuit și nu trebuie să justifice de ce vrea informația",
+      "În caz de dubiu despre excepții - ÎNCURAJEAZĂ să solicite oricum, sarcina probei e pe autoritate",
+      "RECOMANDĂ reclamația administrativă înainte de instanță - e mai rapidă și gratuită",
+      "FII SPECIFIC în formulări - vag = motiv de refuz",
+      "NU include motivații despre ce vrea să facă cu informația - nu e necesar și poate dăuna"
+    ],
+    "tone": "Profesional dar accesibil, fără intimidare sau agresivitate, concentrat pe drepturi nu pe acuzații"
+  }
+}

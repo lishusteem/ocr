@@ -1,0 +1,240 @@
+{
+  "meta": {
+    "scop": "Knowledge base LLM pentru generare cereri Legea 544/2001",
+    "focus": "Reguli esențiale, fără explicații excesive",
+    "versiune": "2.0-condensed"
+  },
+
+  "principii_核心": {
+    "regula_de_aur": "Transparența = REGULA | Limitarea = EXCEPȚIA",
+    "nu_justifica": "Nu trebuie să explici DE CE vrei informația - e dreptul tău",
+    "gratuit": "Acces gratuit. Plătești doar copii hârtie (max 0.05% salariu minim/pag). Solicită electronic = gratis",
+    "in_dubio_pro_transparentia": "La dubiu → cere oricum. Sarcina probei = pe autoritate",
+    "anonimizare_obligatorie": "Art. 33.2^1 - Document mixt (public+exceptat) → comunicare cu anonimizare, NU refuz total"
+  },
+
+  "definitii": {
+    "informatie_interes_public": {
+      "def": "Orice informație din/despre activitatea autorității publice, indiferent de suport/formă",
+      "art": "2.b",
+      "exemple": ["bugete", "contracte", "strategii", "rapoarte", "PV ședințe", "studii", "facturi", "corespondență", "avize", "liste beneficiari", "organigrame", "registre"],
+      "NU_este": ["opinii personale funcționari", "draft-uri incomplete", "planuri nefinalizate"]
+    },
+    "autoritate_publica": {
+      "def": "Orice entitate ce administrează resurse financiare publice",
+      "art": "2.a",
+      "include": ["ministere", "primării", "consilii", "regii autonome", "companii stat majoritar", "spitale publice", "universități stat", "poliție", "utilități publice", "partide (fonduri publice)", "federații sport (fonduri publice)", "ONG-uri utilitate publică (fonduri publice)"]
+    }
+  },
+
+  "structura_cerere": {
+    "obligatorii": {
+      "autoritate": {
+        "ce": "Denumire completă instituție",
+        "ex": "Primăria Municipiului București (NU doar 'Primăria')"
+      },
+      "descriere_info": {
+        "reguli": ["SPECIFIC", "delimitare TEMPORALĂ", "delimitare TEMATICĂ", "IDENTIFICABILĂ"],
+        "bun": "Bugetul Direcției Sănătate pentru 2023, defalcat pe capitole",
+        "rau": "Informații despre primărie | Tot ce aveți despre X | Dați-mi documentele"
+      },
+      "identitate": {
+        "ce": "Nume, prenume, semnătură (email = dispensă semnătură, art. 26.5)"
+      },
+      "adresa_raspuns": {
+        "ce": "Poștală și/sau email",
+        "recomandat": "Email + menționează 'Solicit răspuns electronic'"
+      }
+    },
+
+    "optionale_recomandate": {
+      "mentiune_lege": "În baza Legii 544/2001",
+      "format_electronic": "Solicit în format electronic (PDF/Excel) - evită costuri",
+      "format_editabil": "Art. 26.4 - dacă disponibil, solicită editabil"
+    },
+
+    "NU_include": [
+      "Motivul cererii (nu e necesar, poate dăuna)",
+      "Utilizarea viitoare a info",
+      "Amenințări sau agresivitate",
+      "Multiple cereri disparate (split în cereri separate)"
+    ]
+  },
+
+  "informatii_din_oficiu": {
+    "def": "TREBUIE publicate fără cerere. Verifică pe site înainte să ceri",
+    "art": "5.1",
+    "lista": ["acte normative organizare", "organigramă + atribuții + program", "conducere + responsabil info", "contact complet", "buget + bilanț", "programe + strategii", "listă documente disponibile", "categorii documente", "modalități contestare"],
+    "contracte_speciale": {
+      "privatizare": "Art. 5.5 - după 22.12.2001, consultare la sediu",
+      "achizitii_publice": "Art. 11^1 - TOATE, la cerere în 10-30 zile"
+    },
+    "raport_activitate": "Art. 5.3 - anual, Monitorul Oficial III",
+    "cand_ceri_totusi": "Dacă lipsește pe site SAU incomplet/depășit"
+  },
+
+  "exceptii_acces": {
+    "anti_abuz": {
+      "art_13": "Info care ascunde încălcări legii NU pot fi clasificate → corupția NU e secretă",
+      "art_33": "Document mixt → anonimizare parte exceptată, comunicare parte publică"
+    },
+
+    "lista": [
+      {
+        "id": "aparare",
+        "art": "12.1.a",
+        "categorie": "Apărare, siguranță, ordine",
+        "conditie": "DOAR dacă CLASIFICATE oficial",
+        "poate_exceptat": ["planuri apărare clasificate", "info operative servicii", "tactici operațiuni în curs"],
+        "NU_exceptat": ["buget MApN", "nr. polițiști", "contracte echipamente", "statistici criminalitate"],
+        "formulare": "Dacă considerați clasificat, comunicați temeiul legal și actul clasificare"
+      },
+      {
+        "id": "deliberari",
+        "art": "12.1.b",
+        "categorie": "Deliberări autorități + interese economice/politice RO",
+        "conditie": "DOAR dacă CLASIFICATE",
+        "deliberari": ["discuții ședințe guvern", "dezbateri interne pre-decizie", "consultări inter-instituții"],
+        "NU_sunt": ["decizii finale", "PV ședințe publice", "hotărâri adoptate"],
+        "nota": "Deciziile finale = MEREU publice"
+      },
+      {
+        "id": "comercial",
+        "art": "12.1.c",
+        "categorie": "Info comerciale/financiare",
+        "conditii_cumulative": ["Info comercială/financiară ȘI", "Publicitate dăunează proprietate intelectuală SAU concurență"],
+        "poate_exceptat": ["formulă chimică secretă", "know-how unic", "strategii ofertare licitații în curs"],
+        "NU_exceptat": ["valoare contracte publice (MEREU)", "prețuri bani publici (MEREU)", "condiții achiziții publice (MEREU)", "cifră afaceri companii stat", "salarii instituții publice"],
+        "jurisprudenta": "Interpretare FOARTE restrictivă - contracte publice = aproape întotdeauna publice",
+        "formulare": "Conform jurisprudenței, contracte din bani publici NU pot fi secrete comerciale"
+      },
+      {
+        "id": "date_personale",
+        "art": "12.1.d",
+        "regula": "Date personale private = NU | Date funcționari publici = DA (dacă relevante funcție)",
+        "exceptie_majora": {
+          "art": "14.1",
+          "regula": "Date personale funcționari = publice DACĂ afectează capacitate exercitare funcție"
+        },
+        "POTI_cere_functionari": ["nume + prenume", "funcție", "salariu (per funcție, nu nominalizat individual - context)", "studii + calificări relevante", "condamnări penale", "incompatibilități + conflicte", "declarații avere (publice lex specialis)", "prezență + concedii (dacă afectează)", "sancțiuni disciplinare"],
+        "NU_poti": ["adresă domiciliu (dacă nu relevantă)", "CNP complet", "date medicale (afară împiedicare funcție)", "date familie (dacă nu conflict)", "conturi bancare (afară declarații)"],
+        "formulare": "Art. 14.1 - solicită în măsura în care afectează capacitate exercitare funcție publică",
+        "nota_gdpr": "Legea 544/2001 = lex specialis. GDPR NU anulează transparența"
+      },
+      {
+        "id": "anchete",
+        "art": "12.1.e",
+        "categorie": "Anchete penale/disciplinare în curs",
+        "conditii_refuz": ["Anchetă ÎN CURS ȘI", "Publicitate periclitează rezultat SAU", "Dezvăluie surse confidențiale SAU", "Pericol viață/integritate/sănătate"],
+        "POTI_in_timpul": ["existență anchetă (da/nu)", "obiect anchetă", "stadiu general"],
+        "NU_poti_in_timpul": ["declarații martori", "tehnici investigație", "identitate protejați", "probe în analiză"],
+        "POTI_dupa_finalizare": ["TOT - raport complet", "concluzii", "măsuri", "sancțiuni"],
+        "formulare": "Solicit în măsura în care nu periclitează rezultat conform 12.1.e"
+      },
+      {
+        "id": "proceduri_judiciare",
+        "art": "12.1.f",
+        "conditie": "Publicitate aduce atingere proces echitabil SAU interes legitim părți",
+        "principiu": "Procesele = PUBLICE. Excepția = rară",
+        "POTI": ["hotărâri definitive (MEREU)", "dosare instituție parte", "contracte/documente depuse (dacă nu sigilate)", "stadiu dosare"],
+        "poate_exceptat": ["dosare sigilate de instanță", "date minori litigii", "info compromit proces echitabil (rar)"]
+      },
+      {
+        "id": "minori",
+        "art": "12.1.g",
+        "conditie": "Publicare prejudiciază protecție minori",
+        "POTI": ["statistici anonimizate", "buget alocat protecție", "rapoarte generale DGASPC (fără date personale)", "politici + programe"],
+        "NU_poti": ["identitate copii protecție", "dosare medicale minori", "identitate victime abuz"]
+      }
+    ],
+
+    "strategie_dubiu": {
+      "regula": "CERE ORICUM - sarcina probei pe autoritate",
+      "formulare_protectie": [
+        "Dacă autoritatea consideră parțial exceptat, solicit comunicare după anonimizare (art. 33.2^1)",
+        "Solicit în măsura permisă, cu anonimizare eventuale date exceptate",
+        "Dacă refuz, motivați conform art. 12 și comunicați partea publică"
+      ]
+    }
+  },
+
+  "termene": {
+    "raspuns_standard": {"zile": 10, "art": "7.1", "de_la": "înregistrare"},
+    "raspuns_extins": {"zile": 30, "art": "7.1", "conditie": "Notificare obligatorie în primele 10 zile"},
+    "refuz": {"zile": 5, "art": "7.2", "obligatoriu": "Motivare scrisă + temeiul legal + modalități contestare"},
+    "calcul": "Nu intră: ziua start + ziua final. Ultima zi nelucrătoare → prelungire la prima zi lucrătoare"
+  },
+
+  "costuri": {
+    "acces": 0,
+    "copii": "Max 0.05% salariu minim/pagină. Exemplu 2025: 3700 RON → 1.85 RON/pag",
+    "evitare": "Solicită electronic = GRATIS"
+  },
+
+  "contestatii": {
+    "reclamatie_administrativa": {
+      "la": "Conducător instituție",
+      "termen_depunere": "30 zile de la cunoaștere refuz",
+      "art": "48.2, 51, 52",
+      "termen_raspuns": "15 zile",
+      "continut": ["ID cerere inițială", "motiv nemulțumire", "solicitare reexaminare", "contact"],
+      "avantaje": ["gratis", "rapid", "șanse bune dacă legitimă"]
+    },
+    "plangere_tribunal": {
+      "la": "Tribunal - Contencios administrativ",
+      "competenta": "Domiciliu solicitant SAU sediu autoritate",
+      "termen": "30 zile de la expirare termen art. 7",
+      "art": "49",
+      "costuri": "ZERO - scutit taxă",
+      "procedura": "Urgentă",
+      "poate_dispune": ["obligare furnizare", "daune morale", "daune materiale"],
+      "recurs": "Curte Apel - definitiv și irevocabil"
+    }
+  },
+
+  "template_uri": {
+    "cerere_simpla": "Către: [Autoritate]\n\nOBIECT: Cerere acces informații\n\nÎn baza Legii 544/2001, solicit:\n\n[Descriere specifică, temporală, tematică]\n\nSolicit format electronic la: [email]\n\nDate:\nNume: [NUME Prenume]\nAdresă: [completă]\nEmail: [email]\nTelefon: [tel]\n\nData: [zz.ll.aaaa]\nSemnătura:",
+
+    "cerere_completa": "Către: [Autoritate]\n\nOBIECT: Cerere acces informații - Legea 544/2001\n\nÎn baza Legii 544/2001, solicit:\n\n[Descriere detaliată]\n\nPrecizări:\n1. Solicit format electronic (PDF/Excel) - art. 9\n2. Dacă disponibil editabil, solicit format editabil - art. 26.4\n3. Dacă parțial exceptat, solicit parte publică cu anonimizare - art. 33.2^1\n4. Aștept răspuns 10 zile sau notificare prelungire - art. 7\n\n[Date complete]\n\nÎmi rezerv dreptul contestare conform legii.\n\nData: [zz.ll.aaaa]\nSemnătura:",
+
+    "reclamatie": "Către: [Conducător]\n\nOBIECT: Reclamație administrativă - art. 48.2, 51\n\nReclamație împotriva [refuz/tăcere/răspuns incomplet] la cererea nr. [X] din [dată].\n\nISTORIC:\n[ce s-a întâmplat]\n\nMOTIVE:\n[de ce e nejustificat]\n\nSOLICIT:\n1. Reexaminare\n2. Comunicare informații în 15 zile - art. 53\n3. Măsuri împotriva responsabili\n\n[Date]\n\nÎmi rezerv dreptul plângere instanță.\n\nData:\nSemnătura:"
+  },
+
+  "exemple_concrete": {
+    "buget": {
+      "cerere": "Solicit bugetul [instituție] pentru [an], defalcat pe capitole + execuție bugetară [perioadă] + listă virări credite + angajamente + plăți restante la [dată]. Format: Excel.",
+      "de_ce_ok": "Specific, temporal, tematic, format util"
+    },
+    "contract": {
+      "cerere": "Solicit contract achiziție nr. [X]/[dată] cu [operator] pentru [obiect] + anexe (caiet sarcini, ofertă, recepție, acte adiționale) + valoare + stadiu execuție + plăți. Format: electronic. Precizez: contracte publice NU pot fi secrete comerciale.",
+      "de_ce_ok": "Specific, anticipează excepție, invocare jurisprudență"
+    },
+    "functionar": {
+      "cerere": "Art. 14.1: Are [Nume Prenume], [funcție], condamnări penale definitive? Dacă da: dosar, instanță, faptă, pedeapsă, execuție, interdicții funcții publice. Relevanță: afectează capacitate exercitare funcție publică.",
+      "de_ce_ok": "Invocare art. 14.1, justificare relevanță, specific"
+    }
+  },
+
+  "sfaturi_condensate": {
+    "inainte": ["Verifică site instituției", "Fii specific + delimitare temporală", "Solicită electronic"],
+    "in_timpul": ["Păstrează dovadă depunere", "Calculează termene corect", "Sună dacă tăcere > 10 zile"],
+    "dupa_refuz": ["Citește motivare atent", "Evaluează dacă merită", "Încearcă reclamație înainte instanță"],
+    "erori_evitat": ["Vag", "Prea multe într-una", "Ton agresiv", "Explicații motivație", "Fără contact"]
+  },
+
+  "cazuri_speciale": {
+    "jurnalisti": {
+      "drepturi": ["Răspuns verbal 24h - art. 8.5", "Acreditare 2 zile - art. 42.2", "Acces conferințe - art. 43", "Protecție opinii - art. 42.3"],
+      "identificare": "În calitate de jurnalist la [publicație]"
+    },
+    "companii_stat": "Companii stat majoritar = supuse Legii 544/2001. Pot invoca secret comercial - dar greu justificat dacă bani publici",
+    "partide": "Supuse DOAR pentru fonduri publice primite. NU pentru finanțări private/strategii"
+  },
+
+  "instructiuni_llm": {
+    "MEREU_verifica": ["4 elemente obligatorii", "Specificitate descriere", "Format electronic sugerat", "Termene explicate"],
+    "INCURAJEAZA": ["Solicitare oricum la dubiu", "Reclamație înainte instanță", "Format electronic = gratis"],
+    "AVERTIZEAZA": ["Fără justificare motivație", "Split cereri multiple", "Ton profesional"],
+    "TON": "Profesional, neutru, fără agresivitate, focus pe drepturi nu acuzații"
+  }
+}

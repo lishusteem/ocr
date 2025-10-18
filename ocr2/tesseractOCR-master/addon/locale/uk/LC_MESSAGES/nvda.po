@@ -1,0 +1,353 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: tesseractOCR\n"
+"Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
+"POT-Creation-Date: 2024-02-25 16:55+0000\n"
+"PO-Revision-Date: 2024-02-25 17:16+0000\n"
+"Last-Translator: Heorhii <nvda.translation.uk@gmail.com>\n"
+"Language-Team: Heorhii\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"X-Generator: Poedit 3.4.2\n"
+"X-Poedit-Basepath: ../../../globalPlugins/tesseractOCR\n"
+"X-Poedit-SearchPath-0: __init__.py\n"
+"X-Poedit-SearchPath-1: configPanel.py\n"
+"X-Poedit-SearchPath-2: dialogs.py\n"
+"X-Poedit-SearchPath-3: languages.py\n"
+"X-Poedit-SearchPath-4: list.txt\n"
+"X-Poedit-SearchPath-5: runInThread.py\n"
+"X-Poedit-SearchPath-6: update.py\n"
+"X-Poedit-SearchPath-7: vars.py\n"
+
+#: addon\globalPlugins\tesseractOCR\__init__.py:218
+msgid "It is not a true PDF file!"
+msgstr "Це несправжній файл PDF!"
+
+#: addon\globalPlugins\tesseractOCR\__init__.py:222
+msgid ""
+"The PDF is password protected.\n"
+"\n"
+"If you have introduced the password, make sure it is the correct one.\n"
+"\n"
+"Otherwise, please go to NVDA configurations, TesseractOCR options and mark "
+"the checkbox 'Ask for password'"
+msgstr ""
+"PDF захищено паролем.\n"
+"\n"
+"Якщо ви ввели пароль, будь ласка, переконайтеся, що він правильний.\n"
+"\n"
+"В іншому випадку, будь ласка, увійдіть до налаштувань NVDA, налаштувань "
+"TesseractOCR і позначте прапорець 'Запитувати пароль'"
+
+#. Translators: Message to be announced during Keyboard Help
+#: addon\globalPlugins\tesseractOCR\__init__.py:290
+msgid "Performs OCR to focused file in File Explorer"
+msgstr "Виконує оптичне розпізнавання для вибраного файлу у Провіднику файлів"
+
+#. Translators: Announcing we are not in File Explorer and the key stroke will not do anything...
+#: addon\globalPlugins\tesseractOCR\__init__.py:299
+#: addon\globalPlugins\tesseractOCR\__init__.py:363
+msgid "You are not in File Explorer to perform OCR on a image file..."
+msgstr ""
+"Ви не перебуваєте у файловому провіднику, щоб виконати розпізнавання "
+"зображення..."
+
+#. Translators: Asking to wait untill the process is concluded
+#: addon\globalPlugins\tesseractOCR\__init__.py:313
+#: addon\globalPlugins\tesseractOCR\__init__.py:329
+#: addon\globalPlugins\tesseractOCR\__init__.py:347
+#: addon\globalPlugins\tesseractOCR\__init__.py:377
+msgid "Processing... Please wait... This operation can takes some seconds..."
+msgstr ""
+"Обробка... Зачекайте, будь ласка... Ця операція може зайняти кілька секунд..."
+
+#. Translators: Informing that the file is not from supported types...
+#: addon\globalPlugins\tesseractOCR\__init__.py:336
+#: addon\globalPlugins\tesseractOCR\__init__.py:382
+msgid "File not supported"
+msgstr "Файл не підтримується"
+
+#. For translators: Message to be announced during Keyboard Help
+#: addon\globalPlugins\tesseractOCR\__init__.py:340
+msgid "Performs OCR to a document on the scanner"
+msgstr "Виконує оптичне розпізнавання для документа на сканері"
+
+#. Translators: Message to be announced during Keyboard Help
+#: addon\globalPlugins\tesseractOCR\__init__.py:355
+#, fuzzy
+#| msgid "Performs OCR to focused file in File Explorer"
+msgid "Gets the text from focused accessible PDF file in File Explorer"
+msgstr "Виконує оптичне розпізнавання для вибраного файлу у Провіднику файлів"
+
+#. Translators: Message to be announced during Keyboard Help
+#: addon\globalPlugins\tesseractOCR\__init__.py:386
+msgid "Cancel scanning"
+msgstr "Скасувати сканування"
+
+#. Translators: Informing user the process was terminated
+#: addon\globalPlugins\tesseractOCR\__init__.py:396
+msgid "Scanning process terminated!"
+msgstr "Процес сканування припинено!"
+
+#. Translators: Asking user to enter the PDF password
+#: addon\globalPlugins\tesseractOCR\__init__.py:408
+msgid "Enter your password"
+msgstr "Введіть ваш пароль"
+
+#. Translators: Label of a  combobox used to choose a recognition language
+#: addon\globalPlugins\tesseractOCR\configPanel.py:42
+msgid "Available recognition &language"
+msgstr "Доступна &мова розпізнавання"
+
+#. Translators: Label of a  button used to add more recognition languages
+#: addon\globalPlugins\tesseractOCR\configPanel.py:53
+msgid "&Add"
+msgstr "&Додати"
+
+#. Translators: Name of a list with the languages selected for OCR use
+#: addon\globalPlugins\tesseractOCR\configPanel.py:57
+msgid "Selected languages"
+msgstr "Вибрані мови"
+
+#. Translators: Label of a  button used to remove a recognition language
+#: addon\globalPlugins\tesseractOCR\configPanel.py:65
+msgid "&Remove"
+msgstr "&Видалити"
+
+#. Translators: Label of a  button used to move up a recognition language
+#: addon\globalPlugins\tesseractOCR\configPanel.py:69
+msgid "Move &up"
+msgstr "Перемістити &вгору"
+
+#. Translators: Label of a  button used to move down a recognition language
+#: addon\globalPlugins\tesseractOCR\configPanel.py:73
+msgid "&Move down"
+msgstr "&Перемістити вниз"
+
+#. Translators: Label of a  combobox used to choose a type of document to recognize
+#: addon\globalPlugins\tesseractOCR\configPanel.py:79
+msgid "&Type of document"
+msgstr "&Тип документа"
+
+#. Translators: Label of a  combobox used to choose the device  to be used to digitalize
+#: addon\globalPlugins\tesseractOCR\configPanel.py:90
+msgid "&Scanner:"
+msgstr "&Сканер:"
+
+#. Getting the selected device in config or the first available...
+#: addon\globalPlugins\tesseractOCR\configPanel.py:100
+#: addon\globalPlugins\tesseractOCR\scanFromWia.py:42
+#: addon\globalPlugins\tesseractOCR\vars.py:102
+#: addon\globalPlugins\tesseractOCR\vars.py:106
+msgid "No scanner found"
+msgstr "Сканер не знайдено"
+
+#. Translators: Label of a  combobox used to choose a value for DPI used to digitalize from scanner
+#: addon\globalPlugins\tesseractOCR\configPanel.py:104
+msgid "Resolution in &DPI"
+msgstr "Роздільна здатність у &DPI"
+
+#. Translators: Name  of a checkbox in the configuration dialog ask or not for a password
+#: addon\globalPlugins\tesseractOCR\configPanel.py:115
+msgid "Ask for password"
+msgstr "Запитувати пароль"
+
+#. Translators: The entry for text only, like books and letters for instance...
+#: addon\globalPlugins\tesseractOCR\configPanel.py:195
+#: addon\globalPlugins\tesseractOCR\vars.py:73
+msgid "Text"
+msgstr "Текст"
+
+#. Translators: The entry for various types of docs, invoices, bills, magazines and so on...
+#: addon\globalPlugins\tesseractOCR\configPanel.py:197
+#: addon\globalPlugins\tesseractOCR\vars.py:71
+msgid "Various"
+msgstr "Різне"
+
+#: addon\globalPlugins\tesseractOCR\languages.py:144
+msgid "Cebuan"
+msgstr "Себуанська"
+
+#: addon\globalPlugins\tesseractOCR\languages.py:145
+msgid "Cherokee"
+msgstr ""
+
+#: addon\globalPlugins\tesseractOCR\languages.py:147
+msgid "Esperanto"
+msgstr "Есперанто"
+
+#: addon\globalPlugins\tesseractOCR\languages.py:148
+msgid "Math equations"
+msgstr "Математичні вирази"
+
+#: addon\globalPlugins\tesseractOCR\languages.py:149
+msgid "Filipino"
+msgstr "Філіппінська"
+
+#: addon\globalPlugins\tesseractOCR\languages.py:150
+msgid "Scottish Gaelic"
+msgstr ""
+
+#: addon\globalPlugins\tesseractOCR\languages.py:151
+msgid "Haitian"
+msgstr "Гаїтянська"
+
+#: addon\globalPlugins\tesseractOCR\languages.py:152
+msgid "Javanese"
+msgstr "Яванська"
+
+#: addon\globalPlugins\tesseractOCR\languages.py:153
+msgid "Latin"
+msgstr ""
+
+#: addon\globalPlugins\tesseractOCR\languages.py:154
+msgid "Punjabi"
+msgstr ""
+
+#: addon\globalPlugins\tesseractOCR\languages.py:155
+msgid "Quechua"
+msgstr ""
+
+#: addon\globalPlugins\tesseractOCR\languages.py:156
+msgid "Sindhi"
+msgstr ""
+
+#: addon\globalPlugins\tesseractOCR\languages.py:157
+msgid "Sundanese"
+msgstr "Сунданська"
+
+#: addon\globalPlugins\tesseractOCR\languages.py:158
+msgid "Syriac"
+msgstr "Сирійська"
+
+#: addon\globalPlugins\tesseractOCR\languages.py:159
+msgid "Tigrinya"
+msgstr ""
+
+#: addon\globalPlugins\tesseractOCR\languages.py:160
+msgid "Tonga"
+msgstr "Тонганська"
+
+#: addon\globalPlugins\tesseractOCR\languages.py:161
+msgid "Uyghur"
+msgstr ""
+
+#: addon\globalPlugins\tesseractOCR\languages.py:162
+msgid "Yiddish"
+msgstr ""
+
+#. interrupted before stop
+#. Translators: message to user to report an interuption before stop.
+#: addon\globalPlugins\tesseractOCR\runInThread.py:47
+msgid "interrupted"
+msgstr "перервано"
+
+#. Translators: Reported when no WIA devices are available
+#: addon\globalPlugins\tesseractOCR\scanFromWia.py:37
+msgid ""
+"No WIA devices available. Please check if your scanner is conected and if is "
+"WIA compatible"
+msgstr ""
+"Немає доступних пристроїв WIA. Будь ласка, перевірте, чи ваш сканер "
+"підключено та чи він сумісний з WIA"
+
+#. Check if are more pages to scan...
+#: addon\globalPlugins\tesseractOCR\scanFromWia.py:64
+#: addon\globalPlugins\tesseractOCR\scanFromWia.py:75
+msgid "Do you want to scan one more page?"
+msgstr "Хочете відсканувати ще одну сторінку?"
+
+#. Translators: The entry for various docs,  with auto-orientation...
+#: addon\globalPlugins\tesseractOCR\vars.py:69
+msgid "With auto-orientation"
+msgstr "З автоорієнтацією"
+
+#. Add-on summary, usually the user visible name of the addon.
+#. Translators: Summary for this add-on
+#. to be shown on installation and add-on information found in Add-ons Manager.
+#: buildVars.py:23
+msgid "TesseractOCR: An OCR add-on"
+msgstr "TesseractOCR: додаток для розпізнавання тексту"
+
+#. Add-on description
+#. Translators: Long description to be shown for this add-on on add-on information from add-ons manager
+#: buildVars.py:26
+#, fuzzy
+#| msgid ""
+#| "\n"
+#| "Performs OCR on the selected image file, PDF, JPG, TIF, etc, or in a "
+#| "document through a scanner and shows the results in a browseable "
+#| "message.\n"
+#| "Windows+Control+r - Performs OCR to the selected image file\n"
+#| "Windows+Control+w - Scans and recognize the document in the scanner\n"
+msgid ""
+"\n"
+"Performs OCR on the selected image file, PDF, JPG, TIF, etc, or  a document "
+"through a scanner and also can get the text from an accessible PDF file.\n"
+"The results are shown in a text file, ocr.txt.\n"
+"\n"
+"Windows+Control+r - Performs OCR to the selected image file\n"
+"Windows+Control+w - Scans and recognize the document in the scanner\n"
+"Windows+Control+t - To get the text from an accessible PDF\n"
+msgstr ""
+"\n"
+"Виконує розпізнавання вибраного файлу зображення, PDF, JPG, TIF тощо, або "
+"документа, отриманого за допомогою сканера, і показує результати у вигляді "
+"повідомлення, яке можна переглянути.\n"
+"Windows+Керування+r - виконує розпізнавання вибраного файлу зображення\n"
+"Windows+Керування+w - сканує та розпізнає документ у сканері\n"
+
+#. Author(s)
+#: buildVars.py:37
+msgid ""
+"Rui Fontes <rui.fontes@tiflotecnia.com>, Ângelo Abrantes <ampa4374@gmail."
+"com> and Abel Passos do Nascimento Jr. <abel.passos@gmail.com>"
+msgstr ""
+"Rui Fontes <rui.fontes@tiflotecnia.com>, Ângelo Abrantes <ampa4374@gmail."
+"com> і Abel Passos do Nascimento Jr. <abel.passos@gmail.com>"
+
+#~ msgid "Process wia-cmd-scanner failed:\n"
+#~ msgstr "Процес wia-cmd-scanner видав помилку:\n"
+
+#~ msgid ""
+#~ "\n"
+#~ "Please make sure your scanner is WIA-compliant and can scan in another "
+#~ "application before trying again!"
+#~ msgstr ""
+#~ "\n"
+#~ "Перед повторенням спроби переконайтесь, будь ласка, що ваш сканер "
+#~ "сумісний з WIA і може сканувати в іншому застосунку!"
+
+#~ msgid "TesseractOCR"
+#~ msgstr "TesseractOCR"
+
+#~ msgid "Show password"
+#~ msgstr "Показати пароль"
+
+#~ msgid "Check for updates at startup"
+#~ msgstr "Перевіряти наявність оновлень під час запуску"
+
+#~ msgid ""
+#~ "It is available a new version of this add-on.\n"
+#~ " Do you want to update?"
+#~ msgstr ""
+#~ "Доступна нова версія цього додатка.\n"
+#~ "Ви хочете оновити?"
+
+#~ msgid ""
+#~ "This new version of this add-on is not compatible with your version of "
+#~ "NVDA.\n"
+#~ " The update process will be terminated."
+#~ msgstr ""
+#~ "Нова версія цього додатка несумісна з вашою версією NVDA.\n"
+#~ "Процес оновлення буде припинено."
+
+#~ msgid "&Second recognition language"
+#~ msgstr "&Друга мова розпізнавання"
+
+#~ msgid "&Import language"
+#~ msgstr "&Імпортувати мову"
